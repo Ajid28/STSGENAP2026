@@ -38,32 +38,32 @@ export async function daftardataguru() {
 
     const baris = document.createElement("tr");
 
-    const kolomNIP = document.createElement("td");
-    kolomNIP.textContent = data.NIP;
+    const kolomNip = document.createElement("td");
+    kolomNip.textContent = data.Nip;
 
-    const kolomNAMA= document.createElement("td");
-    kolomNAMA.textContent = data.NAMA;
+    const kolomNama= document.createElement("td");
+    kolomNama.textContent = data.Nama;
 
-    const kolomJENISKELAMIN= document.createElement("td");
-    kolomJENISKELAMIN.textContent = data.JENISKELAMIN;
+    const kolomJenisKelamin= document.createElement("td");
+    kolomJenisKelamin.textContent = data.JenisKelamin;
 
-    const kolomTGLLAHIR= document.createElement("td");
-    kolomTGLLAHIR.textContent = data.TGLLAHIR;
+    const kolomTglLahir= document.createElement("td");
+    kolomTglLahir.textContent = data.TglLahir;
     
-    const kolomMAPEL= document.createElement("td");
-    kolomMAPEL.textContent = data.MAPEL;
+    const kolomMapel= document.createElement("td");
+    kolomMapel.textContent = data.Mapel;
 
-   const kolomALAMAT= document.createElement("td");
-    kolomALAMAT.textContent = data.ALAMAT;
+   const kolomAlamat= document.createElement("td");
+    kolomAlamat.textContent = data.Alamat;
 
-   const kolomNOTLP = document.createElement("td");
-    kolomNOTLP.textContent = data.NOTLP;
+   const kolomNotlp = document.createElement("td");
+    kolomNotlp.textContent = data.Notlp;
 
-   const kolomEMAIL= document.createElement("td");
-    kolomEMAIL.textContent = data.EMAIL;
+   const kolomEmail= document.createElement("td");
+    kolomEmail.textContent = data.Email;
 
-   const kolomPENDIDIKAN_TERAKHIR= document.createElement("td");
-    kolomPENDIDIKAN_TERAKHIR.textContent = data.PENDIDIKAN_TERAKHIR;
+   const kolomPendidikan_Terakhir= document.createElement("td");
+    kolomPendidikan_Terakhir.textContent = data.Pendidikan_Terakhir;
 
    
     const kolomAksi = document.createElement("td");
@@ -83,15 +83,15 @@ export async function daftardataguru() {
     kolomAksi.appendChild(document.createTextNode(" "));
     kolomAksi.appendChild(tombolHapus);
 
-    baris.appendChild(kolomNIP);
-    baris.appendChild(kolomNAMA);
-    baris.appendChild(kolomJENISKELAMIN);
-    baris.appendChild(kolomTGLLAHIR);
-    baris.appendChild(kolomMAPEL);
-    baris.appendChild(kolomALAMAT);
-    baris.appendChild(kolomNOTLP);
-    baris.appendChild(kolomEMAIL);
-    baris.appendChild(kolomPENDIDIKAN_TERAKHIR);
+    baris.appendChild(kolomNip);
+    baris.appendChild(kolomNama);
+    baris.appendChild(kolomJenisKelamin);
+    baris.appendChild(kolomTglLahir);
+    baris.appendChild(kolomMapel);
+    baris.appendChild(kolomAlamat);
+    baris.appendChild(kolomNotlp);
+    baris.appendChild(kolomEmail);
+    baris.appendChild(kolomPendidikan_Terakhir);
     baris.appendChild(kolomAksi);
 
     tabel.appendChild(baris);
@@ -102,27 +102,27 @@ export async function daftardataguru() {
 // TAMBAH DATA GURU
 
 export async function tambahdataguru() {
-  const NIP = document.getElementById("NIP").value;
-  const NAMA = document.getElementById("NAMA").value;
-  const JENISKELAMIN = document.getElementById("JENISKELAMIN").value;
-  const TGLLAHIR= document.getElementById("TGLLAHIR").value;
-  const MAPEL = document.getElementById("MAPEL").value;
-  const ALAMAT = document.getElementById("ALAMAT").value;
-  const NOTLP = document.getElementById("NOTLP").value;
-  const EMAIL = document.getElementById("EMAIL").value;
-  const PENDIDIKAN_TERAKHIR = document.getElementById("PENDIDIKAN_TERAKHIR").value;
+  const Nip = document.getElementById("Nip").value;
+  const Nama = document.getElementById("Nama").value;
+  const JenisKelamin = document.getElementById("JenisKelamin").value;
+  const TglLahir= document.getElementById("TglLahir").value;
+  const Mapel = document.getElementById("Mapel").value;
+  const Alamat = document.getElementById("Alamat").value;
+  const Notlp = document.getElementById("Notlp").value;
+  const Email = document.getElementById("Email").value;
+  const Pendidikan_Terakhir = document.getElementById("Pendidikan_Terakhir").value;
   
   
-  await addDoc(dataguruCollection, {
-    NIP: NIP,
-    NAMA: NAMA,
-    JENISKELAMIN : JENISKELAMIN, 
-    TGLLAHIR: TGLLAHIR, 
-    MAPEL : MAPEL, 
-    ALAMAT : ALAMAT, 
-    NOTLP : NOTLP, 
-    EMAIL : EMAIL, 
-    PENDIDIKAN_TERAKHIR
+  await addDoc(dataguruCollection,{
+    Nip: Nip,
+    Nama: Nama,
+    JenisKelamin : JenisKelamin, 
+    TglLahir: TglLahir, 
+    Mapel : Mapel, 
+    Alamat : Alamat, 
+    Notlp : Notlp, 
+    Email : Email, 
+    Pendidikan_Terakhir
   });
 
   window.location.href = "daftar.html";
@@ -151,27 +151,27 @@ export async function ambildataguru(id) {
 // UBAH DATA GURU
 
 export async function ubahdataguru(id) {
-  const NIP = document.getElementById("NIP").value;
-  const NAMA = document.getElementById("NAMA").value;
-  const JENISKELAMIN= document.getElementById("JENISKELAMIN").value;
-  const TGLLAHIR= document.getElementById("TGLLAHIR").value;
-  const MAPEL= document.getElementById("MAPEL").value;
-  const ALAMAT= document.getElementById("ALAMAT").value;
-  const NOTLP= document.getElementById("NOTLP").value;
-  const EMAIL= document.getElementById("EMAIL").value;
-  const PENDIDIKAN_TERAKHIR= document.getElementById("PENDIDIKAN_TERAKHIR").value;
+  const Nip = document.getElementById("Nip").value;
+  const Nama = document.getElementById("Nama").value;
+  const JenisKelamin= document.getElementById("JenisKelamin").value;
+  const TglLahir= document.getElementById("TglLahir").value;
+  const Mapel= document.getElementById("Mapel").value;
+  const Alamat= document.getElementById("Alamat").value;
+  const Notlp= document.getElementById("Notlp").value;
+  const Email= document.getElementById("Email").value;
+  const Pendidikan_Terakhir= document.getElementById("Pendidikan_Terakhir").value;
 
 
   await updateDoc(doc(db, "dataguru", id), {
-    NIP: NIP,
-    NAMA: NAMA,
-    JENISKELAMIN:JENISKELAMIN, 
-    TGLLAHIR: TGLLAHIR, 
-    MAPEL : MAPEL, 
-    ALAMAT : ALAMAT, 
-    NOTLP : NOTLP, 
-    EMAIL : EMAIL, 
-    PENDIDIKAN_TERAKHIR
+    Nip: Nip,
+    Nama: Nama,
+    JenisKelamin:JenisKelamin, 
+    TglLahir: TglLahir, 
+    Mapel : Mapel, 
+    Alamat : Alamat, 
+    Notlp : Notlp, 
+    Email : Email, 
+    Pendidikan_Terakhir
   });
 
   window.location.href = "daftar.html";

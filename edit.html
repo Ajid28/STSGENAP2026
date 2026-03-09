@@ -15,32 +15,32 @@
   <form id="formUbah">
 
     
-    <label>NIP</label>
-    <input type="text" id="NIP" required>
+    <label>Nip</label>
+    <input type="text" id="Nip" required>
 
     <label>Nama </label>
-    <input type="text" id="NAMA" required>
+    <input type="text" id="Nama" required>
 
-    <label>JENISKELAMIN</label>
-    <input type="text" id="JENISKELAMIN" required>
+    <label>JenisKelamin</label>
+    <input type="text" id="JenisKelamin" required>
     
-    <label>TGLLAHIR</label>
-    <input type="text" id="TGLLAHIR" required>
+    <label>TglLahir</label>
+    <input type="text" id="TglLahir" required>
 
-    <label>MAPEL </label>
-    <input type="text" id="MAPEL" required>
+    <label>Mapel </label>
+    <input type="text" id="Mapel" required>
 
-    <label>ALAMAT</label>
-    <input type="text" id="ALAMAT" required>
+    <label>Alamat</label>
+    <input type="text" id="Alamat" required>
 
-   <label>NOTLP</label>
-    <input type="text" id="NOTLP" required>
+   <label>Notlp</label>
+    <input type="text" id="Notlp" required>
 
-    <label>EMAIL </label>
-    <input type="text" id="EMAIL" required>
+    <label>Email </label>
+    <input type="text" id="Email" required>
 
-    <label>PENDIDIKAN_TERAKHIR</label>
-    <input type="text" id="PENDIDIKAN_TERAKHIR" required>
+    <label>Pendidikan_Tetakhir</label>
+    <input type="text" id="Pendidikan_Terakhir" required>
 
 
     <button type="submit">Simpan</button>
@@ -61,15 +61,15 @@ const iddataguru = params.get('id');
 const dataguru = await ambildataguru(iddataguru);
 
 // isi form
-document.getElementById('NIP').value = dataguru.NIP;
-document.getElementById('NAMA').value = dataguru.NAMA;
-document.getElementById('JENISKELAMIN').value = dataguru.JENISKELAMIN
-document.getElementById('TGLLAHIR').value = dataguru.TGLLAHIR
- document.getElementById('MAPEL').value = dataguru.MAPEL
- document.getElementById('ALAMAT').value = dataguru.ALAMAT
- document.getElementById('NOTLP').value = dataguru.NOTLP
- document.getElementById('EMAIL').value = dataguru.EMAIL
- document.getElementById('PENDIDIKAN_TERAKHIR').value = dataguru.PENDIDIKAN_TERAKHIR
+document.getElementById('Nip').value = dataguru.Nip;
+document.getElementById('Nama').value = dataguru.Nama;
+document.getElementById('JenisKelamin').value = dataguru.JenisKelamin
+document.getElementById('TglLahir').value = dataguru.TglLahir
+ document.getElementById('Mapel').value = dataguru.Mapel
+ document.getElementById('Alamat').value = dataguru.Alamat
+ document.getElementById('Notlp').value = dataguru.Notlp
+ document.getElementById('Email').value = dataguru.Email
+ document.getElementById('Pendidikan_Terakhir').value = dataguru.Pendidikan_Terakhir
 // submit update
 const form = document.getElementById('formUbah');
 form.addEventListener('submit', function(e) {
